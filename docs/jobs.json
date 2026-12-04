@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-03T22:33:43.500241+00:00",
+  "updated": "2026-12-04T22:33:46.430735+00:00",
   "jobs": [
+    {
+      "id": "workday-altera-job/Toronto-Ontario-Canada/Embedded-Solutions-Intern_R03512",
+      "ids": [
+        "workday-altera-job/Toronto-Ontario-Canada/Embedded-Solutions-Intern_R03512",
+        "simplify-4ccc4882-9c6b-4b28-b158-1e19f13789d6"
+      ],
+      "company": "Altera",
+      "title": "Embedded Solutions Intern",
+      "location": "Toronto, Ontario, Canada; Toronto, ON, Canada",
+      "link": "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/Embedded-Solutions-Intern_R03512",
+      "posted": "2026-11-24",
+      "term": "",
+      "flags": "",
+      "region": "canada"
+    },
+    {
+      "id": "workday-altera-job/Toronto-Ontario-Canada/FPGA-Design-Verification-Intern_R03440",
+      "ids": [
+        "workday-altera-job/Toronto-Ontario-Canada/FPGA-Design-Verification-Intern_R03440",
+        "simplify-eef0bf45-79ba-49ea-8ea8-a7ba15a0b810"
+      ],
+      "company": "Altera",
+      "title": "FPGA Design Verification Intern",
+      "location": "Toronto, Ontario, Canada; Toronto, ON, Canada",
+      "link": "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/FPGA-Design-Verification-Intern_R03440",
+      "posted": "2026-11-09",
+      "term": "",
+      "flags": "",
+      "region": "canada"
+    },
     {
       "id": "amazon-10616046",
       "ids": [
@@ -42,6 +72,20 @@
       "term": "",
       "flags": "",
       "region": "canada"
+    },
+    {
+      "id": "amazon-10620592",
+      "ids": [
+        "amazon-10620592"
+      ],
+      "company": "Amazon",
+      "title": "Robotics - System Admin Engineer Intern 2027",
+      "location": "Austin, Texas, USA",
+      "link": "https://www.amazon.jobs/en/jobs/10620592",
+      "posted": "2026-12-03",
+      "term": "",
+      "flags": "",
+      "region": "us"
     },
     {
       "id": "amazon-10604778",
@@ -99,20 +143,6 @@
       "link": "https://www.amazon.jobs/en/jobs/10576619",
       "posted": "2026-10-23",
       "term": "Summer 2027",
-      "flags": "",
-      "region": "us"
-    },
-    {
-      "id": "amazon-10573570",
-      "ids": [
-        "amazon-10573570"
-      ],
-      "company": "Amazon",
-      "title": "Embedded Firmware Co-op, Amazon Robotics - Spring 2027",
-      "location": "North Reading, Massachusetts, USA",
-      "link": "https://www.amazon.jobs/en/jobs/10573570",
-      "posted": "2026-10-08",
-      "term": "Spring 2027",
       "flags": "",
       "region": "us"
     },
@@ -247,13 +277,14 @@
       "id": "amd-84595",
       "ids": [
         "amd-84595",
-        "amd-92896"
+        "amd-92896",
+        "amd-96901"
       ],
       "company": "AMD",
       "title": "Physical Design Engineer",
       "location": "MARKHAM, Canada; VANCOUVER, Canada",
       "link": "https://careers.amd.com/jobs/84595?lang=en-us",
-      "posted": "2026-12-01",
+      "posted": "2026-12-04",
       "term": "",
       "flags": "",
       "region": "canada"
@@ -310,34 +341,6 @@
       "location": "MARKHAM, Canada",
       "link": "https://careers.amd.com/jobs/98337?lang=en-us",
       "posted": "2026-11-24",
-      "term": "",
-      "flags": "",
-      "region": "canada"
-    },
-    {
-      "id": "amd-97356",
-      "ids": [
-        "amd-97356"
-      ],
-      "company": "AMD",
-      "title": "GPU Systems Design Engineer",
-      "location": "MARKHAM, Canada",
-      "link": "https://careers.amd.com/jobs/97356?lang=en-us",
-      "posted": "2026-11-19",
-      "term": "",
-      "flags": "",
-      "region": "canada"
-    },
-    {
-      "id": "amd-100563",
-      "ids": [
-        "amd-100563"
-      ],
-      "company": "AMD",
-      "title": "Digital Design Verification Engineer",
-      "location": "MARKHAM, Canada",
-      "link": "https://careers.amd.com/jobs/100563?lang=en-us",
-      "posted": "2026-11-19",
       "term": "",
       "flags": "",
       "region": "canada"
@@ -718,20 +721,6 @@
       "region": "us"
     },
     {
-      "id": "greenhouse-figureai-4676467006",
-      "ids": [
-        "greenhouse-figureai-4676467006"
-      ],
-      "company": "Figure AI",
-      "title": "Electrical Engineering Intern [Winter 2027]",
-      "location": "San Jose, CA",
-      "link": "https://job-boards.greenhouse.io/figureai/jobs/4676467006",
-      "posted": "2026-10-08",
-      "term": "Winter 2027",
-      "flags": "",
-      "region": "us"
-    },
-    {
       "id": "greenhouse-figureai-4722086006",
       "ids": [
         "greenhouse-figureai-4722086006"
@@ -802,15 +791,15 @@
       "region": "us"
     },
     {
-      "id": "huawei-2750210",
+      "id": "huawei-2689959",
       "ids": [
-        "huawei-2750210"
+        "huawei-2689959"
       ],
       "company": "Huawei",
-      "title": "Researcher \u2013 Agent Platform R&D",
+      "title": "Research Engineer - AI Workload & Systems",
       "location": "Markham, Ontario, Canada",
-      "link": "https://huaweicanada.recruitee.com/o/researcher-agent-platform-rd",
-      "posted": "2026-11-19",
+      "link": "https://huaweicanada.recruitee.com/o/research-engineer-ai-workload-systems",
+      "posted": "2026-12-04",
       "term": "",
       "flags": "",
       "region": "canada"
@@ -830,10 +819,36 @@
       "region": "us"
     },
     {
-      "id": "l3harris-100436628800",
+      "id": "infineon-HRC1486343",
       "ids": [
-        "l3harris-100436628800",
-        "l3harris-100436628848",
+        "infineon-HRC1486343"
+      ],
+      "company": "Infineon",
+      "title": "Internship - Analog Mixed-Signal Design",
+      "location": "San Jose, CA, US",
+      "link": "https://jobs.infineon.com/careers/job/563808968881692",
+      "posted": "2026-12-04",
+      "term": "",
+      "flags": "",
+      "region": "us"
+    },
+    {
+      "id": "l3harris-104184785392",
+      "ids": [
+        "l3harris-104184785392"
+      ],
+      "company": "L3Harris",
+      "title": "Systems Engineer Intern",
+      "location": "Mason, Ohio",
+      "link": "https://careers.l3harris.com/en/job/mason/systems-engineer-intern/4832/104184785392",
+      "posted": "2026-12-04",
+      "term": "",
+      "flags": "",
+      "region": "us"
+    },
+    {
+      "id": "l3harris-100436628896",
+      "ids": [
         "l3harris-100436628896",
         "l3harris-100667887008",
         "l3harris-100989135664",
@@ -844,7 +859,7 @@
       "company": "L3Harris",
       "title": "Systems Engineering Intern",
       "location": "Salt Lake City, UT; Forest, VA; Rochester, NY",
-      "link": "https://careers.l3harris.com/en/job/salt-lake-city/systems-engineering-intern/4832/100436628800",
+      "link": "https://careers.l3harris.com/en/job/salt-lake-city/systems-engineering-intern/4832/100436628896",
       "posted": "2026-11-28",
       "term": "",
       "flags": "",
@@ -909,21 +924,6 @@
       "posted": "2026-11-13",
       "term": "Summer 2027",
       "flags": "\ud83c\udf93",
-      "region": "us"
-    },
-    {
-      "id": "greenhouse-lightmatter-5473832008",
-      "ids": [
-        "greenhouse-lightmatter-5473832008",
-        "simplify-239630c8-42e9-421c-a908-9be5bd749777"
-      ],
-      "company": "Lightmatter",
-      "title": "Silicon Validation & Test Automation, Intern Summer 2027",
-      "location": "Mountain View, CA",
-      "link": "https://boards.greenhouse.io/lightmatter/jobs/5473832008?gh_jid=5473832008",
-      "posted": "2026-11-24",
-      "term": "Summer 2027",
-      "flags": "",
       "region": "us"
     },
     {
@@ -997,6 +997,34 @@
       "region": "us"
     },
     {
+      "id": "ultipro-MAC5000MCDW-78b7b534-bc18-4ddb-bb00-cd8f1487779f",
+      "ids": [
+        "ultipro-MAC5000MCDW-78b7b534-bc18-4ddb-bb00-cd8f1487779f"
+      ],
+      "company": "MDA Space",
+      "title": "Intermediate Electronics Validation and Test Engineer/Designer",
+      "location": "Sainte-Anne-de-Bellevue, Quebec, Canada",
+      "link": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=78b7b534-bc18-4ddb-bb00-cd8f1487779f",
+      "posted": "2026-12-04",
+      "term": "",
+      "flags": "",
+      "region": "canada"
+    },
+    {
+      "id": "ultipro-MAC5000MCDW-4dac9c54-d226-4a87-b927-4b7a136c3b4e",
+      "ids": [
+        "ultipro-MAC5000MCDW-4dac9c54-d226-4a87-b927-4b7a136c3b4e"
+      ],
+      "company": "MDA Space",
+      "title": "Power Electronics PCB Designer",
+      "location": "Kanata, Ontario, Canada",
+      "link": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=4dac9c54-d226-4a87-b927-4b7a136c3b4e",
+      "posted": "2026-12-04",
+      "term": "",
+      "flags": "",
+      "region": "canada"
+    },
+    {
       "id": "ultipro-MAC5000MCDW-2d5d7a56-04bd-45b8-b057-814b59fd3b61",
       "ids": [
         "ultipro-MAC5000MCDW-2d5d7a56-04bd-45b8-b057-814b59fd3b61"
@@ -1023,6 +1051,20 @@
       "term": "Winter 2027",
       "flags": "",
       "region": "canada"
+    },
+    {
+      "id": "microsoft-200065702",
+      "ids": [
+        "microsoft-200065702"
+      ],
+      "company": "Microsoft",
+      "title": "Research Intern - Research in Software Engineering, ML Systems, Agents",
+      "location": "Redmond, WA, US",
+      "link": "https://apply.careers.microsoft.com/careers/job/1970393557054069",
+      "posted": "2026-12-04",
+      "term": "",
+      "flags": "",
+      "region": "us"
     },
     {
       "id": "greenhouse-neuralink-7565469003",
@@ -1179,16 +1221,31 @@
       "region": "canada"
     },
     {
-      "id": "nokia-41936",
+      "id": "workday-nvidia-job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
       "ids": [
-        "nokia-41936"
+        "workday-nvidia-job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447"
       ],
-      "company": "Nokia",
-      "title": "Jr. Embedded Software Developer - Timing and Synchronization",
-      "location": "Ottawa, Ontario",
-      "link": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41936",
+      "company": "NVIDIA",
+      "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
+      "location": "Canada, Toronto; Canada, Remote",
+      "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
       "posted": "2026-12-02",
-      "term": "",
+      "term": "Summer 2027",
+      "flags": "",
+      "region": "canada"
+    },
+    {
+      "id": "workday-nvidia-job/Canada-Toronto/ASIC-Verification-Intern---Summer-2027_JR2027982",
+      "ids": [
+        "workday-nvidia-job/Canada-Toronto/ASIC-Verification-Intern---Summer-2027_JR2027982",
+        "simplify-409557ba-787e-483f-90a0-5070340bc017"
+      ],
+      "company": "NVIDIA",
+      "title": "ASIC Verification Intern - Summer 2027",
+      "location": "Canada, Toronto; Toronto, ON, Canada",
+      "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/ASIC-Verification-Intern---Summer-2027_JR2027982",
+      "posted": "2026-11-25",
+      "term": "Summer 2027",
       "flags": "",
       "region": "canada"
     },
@@ -1502,7 +1559,7 @@
       "title": "RTL Design Engineer Intern ",
       "location": "Austin, Texas, United States; San Jose, California, United States",
       "link": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271328004",
-      "posted": "2026-11-25",
+      "posted": "2026-12-04",
       "term": "",
       "flags": "",
       "region": "us"
@@ -1891,16 +1948,17 @@
       "region": "us"
     },
     {
-      "id": "simplify-31b163c5-2933-4708-b57f-40ac28e156d1",
+      "id": "simplify-1e3d3a80-84e2-4576-8274-bb56e5167f47",
       "ids": [
+        "simplify-1e3d3a80-84e2-4576-8274-bb56e5167f47",
         "simplify-31b163c5-2933-4708-b57f-40ac28e156d1"
       ],
       "company": "GE Appliances",
       "title": "Electrical Engineer Co-op",
       "location": "Louisville, KY",
-      "link": "https://haier.wd3.myworkdayjobs.com/ge_appliances/job/USA-Louisville-KY/Electrical-Engineering-Co-op-Summer-2027_REQ-26429",
+      "link": "https://haier.wd3.myworkdayjobs.com/ge_appliances/job/USA-Louisville-KY/Electrical-Engineering-Co-op-Spring-2027_REQ-24834",
       "posted": "2026-08-05",
-      "term": "Summer 2027",
+      "term": "Spring 2027, Summer 2027",
       "flags": "",
       "region": "us"
     },
@@ -2217,21 +2275,6 @@
       "region": "us"
     },
     {
-      "id": "simplify-891249a0-9f2a-498b-98ff-d66eb21d33a8",
-      "ids": [
-        "simplify-891249a0-9f2a-498b-98ff-d66eb21d33a8",
-        "simplify-8cfa2d3f-ae04-4615-a8ca-4ebb1159bef8"
-      ],
-      "company": "CesiumAstro",
-      "title": "Embedded Software Engineer Intern",
-      "location": "Melbourne, FL; Austin, TX",
-      "link": "https://jobs.lever.co/CesiumAstro/e3abc815-107d-4206-8a83-dd02932e2361/apply",
-      "posted": "2026-11-09",
-      "term": "Summer 2027",
-      "flags": "",
-      "region": "us"
-    },
-    {
       "id": "simplify-5206048b-f392-4172-9f1c-bc86c12eabb3",
       "ids": [
         "simplify-5206048b-f392-4172-9f1c-bc86c12eabb3"
@@ -2326,20 +2369,6 @@
       "link": "https://twosigma.avature.net/careers/JobDetail/14289",
       "posted": "2026-09-22",
       "term": "Summer 2027",
-      "flags": "",
-      "region": "us"
-    },
-    {
-      "id": "simplify-74c6f147-4883-4604-aff2-061d1669fc6b",
-      "ids": [
-        "simplify-74c6f147-4883-4604-aff2-061d1669fc6b"
-      ],
-      "company": "Figure",
-      "title": "Electrical Engineer Intern",
-      "location": "San Jose, CA",
-      "link": "https://job-boards.greenhouse.io/figureai/jobs/4676467006",
-      "posted": "2026-04-27",
-      "term": "Winter 2027",
       "flags": "",
       "region": "us"
     },
@@ -2440,20 +2469,6 @@
       "posted": "2026-09-24",
       "term": "Summer 2027",
       "flags": "",
-      "region": "canada"
-    },
-    {
-      "id": "simplify-2d866a2b-fec0-4355-b608-8833148a995f",
-      "ids": [
-        "simplify-2d866a2b-fec0-4355-b608-8833148a995f"
-      ],
-      "company": "Marvell",
-      "title": "Analog Design Intern Co-op - Master\u2019s",
-      "location": "Toronto, ON, Canada",
-      "link": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Toronto-Canada/Analog-Design-Intern--Master-s---2027-Co-Op_2603862",
-      "posted": "2026-09-24",
-      "term": "Summer 2027",
-      "flags": "\ud83c\udf93",
       "region": "canada"
     },
     {
@@ -2761,20 +2776,6 @@
       "location": "Torrance, CA",
       "link": "https://jobs.ashbyhq.com/Antares/3061297c-a666-47be-a58a-b62881bf183d/application?embed=true",
       "posted": "2026-09-10",
-      "term": "Summer 2027",
-      "flags": "",
-      "region": "us"
-    },
-    {
-      "id": "simplify-b645d72b-c6ef-4d01-9338-2730eccd3665",
-      "ids": [
-        "simplify-b645d72b-c6ef-4d01-9338-2730eccd3665"
-      ],
-      "company": "Shure",
-      "title": "Electrical Engineering Intern - Digital Circuitry",
-      "location": "Niles, IL, USA",
-      "link": "https://careersus-shure.icims.com/jobs/5013/job?mobile=true&needsRedirect=false",
-      "posted": "2026-09-03",
       "term": "Summer 2027",
       "flags": "",
       "region": "us"
@@ -3183,17 +3184,16 @@
       "region": "canada"
     },
     {
-      "id": "simplify-0e97ac62-0c17-4e03-94cd-c494e43101ee",
+      "id": "simplify-7041f2db-7b76-4047-a3f8-ffe4cfe4d262",
       "ids": [
-        "simplify-0e97ac62-0c17-4e03-94cd-c494e43101ee",
         "simplify-7041f2db-7b76-4047-a3f8-ffe4cfe4d262"
       ],
       "company": "NVIDIA",
       "title": "PCIe Design Verification Intern",
-      "location": "Santa Clara, CA; Austin, TX",
-      "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PCIe-Design-Verification-Intern---Spring-2027_JR2026704",
+      "location": "Austin, TX",
+      "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/PCIe-Design-Verification-Intern---Summer-2027_JR2026708",
       "posted": "2026-10-06",
-      "term": "Winter 2027, Summer 2027",
+      "term": "Summer 2027",
       "flags": "",
       "region": "us"
     },
@@ -3697,20 +3697,6 @@
       "region": "us"
     },
     {
-      "id": "simplify-409557ba-787e-483f-90a0-5070340bc017",
-      "ids": [
-        "simplify-409557ba-787e-483f-90a0-5070340bc017"
-      ],
-      "company": "NVIDIA",
-      "title": "ASIC Verification Intern",
-      "location": "Toronto, ON, Canada",
-      "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/ASIC-Verification-Intern---Summer-2027_JR2027982",
-      "posted": "2026-10-19",
-      "term": "Summer 2027",
-      "flags": "",
-      "region": "canada"
-    },
-    {
       "id": "simplify-bae92d91-3c07-4aed-a6b7-d47d4f6673e0",
       "ids": [
         "simplify-bae92d91-3c07-4aed-a6b7-d47d4f6673e0"
@@ -3952,20 +3938,6 @@
       "region": "us"
     },
     {
-      "id": "simplify-5466f04d-9bfa-47d7-8f24-e4492d1a699c",
-      "ids": [
-        "simplify-5466f04d-9bfa-47d7-8f24-e4492d1a699c"
-      ],
-      "company": "Amazon",
-      "title": "Embedded Firmware Co-op",
-      "location": "North Reading, MA; Westborough, MA",
-      "link": "https://amazon.jobs/en/jobs/10573570/embedded-firmware-co-op-amazon-robotics-spring-2027",
-      "posted": "2026-10-23",
-      "term": "Spring 2027",
-      "flags": "",
-      "region": "us"
-    },
-    {
       "id": "simplify-a16ccfa8-5e85-494a-bc92-a83884f4a06d",
       "ids": [
         "simplify-a16ccfa8-5e85-494a-bc92-a83884f4a06d"
@@ -4190,20 +4162,6 @@
       "posted": "2026-10-12",
       "term": "",
       "flags": "",
-      "region": "us"
-    },
-    {
-      "id": "simplify-365794f9-57cb-460f-a01a-ff545f9d0cc9",
-      "ids": [
-        "simplify-365794f9-57cb-460f-a01a-ff545f9d0cc9"
-      ],
-      "company": "Aurora Innovation",
-      "title": "LiDAR Systems Intern",
-      "location": "Mountain View, CA",
-      "link": "https://jobs.ashbyhq.com/aurora-operations-inc/ce5ad079-0588-402a-aa0e-b5efe0ba28f1/application?embed=true",
-      "posted": "2026-10-01",
-      "term": "Summer 2027",
-      "flags": "\ud83c\udf93",
       "region": "us"
     },
     {
@@ -4489,20 +4447,6 @@
       "term": "Summer 2027",
       "flags": "",
       "region": "canada"
-    },
-    {
-      "id": "simplify-7772f70d-d994-4fdf-8874-04f00ed5e24b",
-      "ids": [
-        "simplify-7772f70d-d994-4fdf-8874-04f00ed5e24b"
-      ],
-      "company": "ASML",
-      "title": "Electrical Engineer Co-op Intern",
-      "location": "Wilton, CT",
-      "link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/CoOp---Electrical-Engineer--Internship-_J-00356208",
-      "posted": "2026-11-02",
-      "term": "",
-      "flags": "",
-      "region": "us"
     },
     {
       "id": "simplify-d72dce77-ec3e-4046-b385-66b478ca3a5f",
@@ -4844,6 +4788,20 @@
       "region": "us"
     },
     {
+      "id": "simplify-891249a0-9f2a-498b-98ff-d66eb21d33a8",
+      "ids": [
+        "simplify-891249a0-9f2a-498b-98ff-d66eb21d33a8"
+      ],
+      "company": "CesiumAstro",
+      "title": "Embedded Software Engineer Intern",
+      "location": "Melbourne, FL",
+      "link": "https://jobs.lever.co/CesiumAstro/e3abc815-107d-4206-8a83-dd02932e2361/apply",
+      "posted": "2026-11-09",
+      "term": "Summer 2027",
+      "flags": "",
+      "region": "us"
+    },
+    {
       "id": "simplify-27b9ae7c-3c39-4571-b244-8bd46c4974f5",
       "ids": [
         "simplify-27b9ae7c-3c39-4571-b244-8bd46c4974f5"
@@ -4913,20 +4871,6 @@
       "term": "",
       "flags": "",
       "region": "us"
-    },
-    {
-      "id": "simplify-eef0bf45-79ba-49ea-8ea8-a7ba15a0b810",
-      "ids": [
-        "simplify-eef0bf45-79ba-49ea-8ea8-a7ba15a0b810"
-      ],
-      "company": "Altera",
-      "title": "FPGA Design Verification Intern",
-      "location": "Toronto, ON, Canada",
-      "link": "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/FPGA-Design-Verification-Intern_R03440",
-      "posted": "2026-11-09",
-      "term": "",
-      "flags": "",
-      "region": "canada"
     },
     {
       "id": "simplify-532e2d8b-3d5d-4469-b85c-3e90d722d47c",
@@ -5692,20 +5636,6 @@
       "region": "us"
     },
     {
-      "id": "simplify-54b604ed-cdf0-4d1b-b9cf-d01b687dcd49",
-      "ids": [
-        "simplify-54b604ed-cdf0-4d1b-b9cf-d01b687dcd49"
-      ],
-      "company": "Nottingham Spirk",
-      "title": "Firmware Co-op",
-      "location": "Cleveland, OH",
-      "link": "https://nottinghamspirk.applytojob.com/apply/udpROpEzBV/Firmware-Spring-2027-CoOp",
-      "posted": "2026-11-21",
-      "term": "Spring 2027",
-      "flags": "",
-      "region": "us"
-    },
-    {
       "id": "simplify-e7c2e379-3430-42d1-abd6-d69a7fab5857",
       "ids": [
         "simplify-e7c2e379-3430-42d1-abd6-d69a7fab5857"
@@ -5716,20 +5646,6 @@
       "link": "https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-AZ-TUCSON-M02--1151-E-Hermans-Rd--BLDG-M02/Advanced-Effector-Guidance-Systems-Electrical-Engineer-Intern--Summer-2027-_01870393-1",
       "posted": "2026-11-16",
       "term": "Summer 2027",
-      "flags": "",
-      "region": "us"
-    },
-    {
-      "id": "simplify-9c9115ad-7e10-4ed2-9f6d-b00d4a2c8f1c",
-      "ids": [
-        "simplify-9c9115ad-7e10-4ed2-9f6d-b00d4a2c8f1c"
-      ],
-      "company": "Neogen",
-      "title": "Embedded Systems Engineer Intern",
-      "location": "Oakdale, MN",
-      "link": "https://neogen.wd5.myworkdayjobs.com/neogencareers/job/Oakdale/Software-or-Firmware-Engineer-Intern_REQ-11064",
-      "posted": "2026-11-22",
-      "term": "",
       "flags": "",
       "region": "us"
     },
@@ -5807,13 +5723,14 @@
       "id": "simplify-13cb67a5-c287-4ef1-a6ec-ff256d6c3e0b",
       "ids": [
         "simplify-13cb67a5-c287-4ef1-a6ec-ff256d6c3e0b",
-        "simplify-4a62e5ed-957f-47c6-82d1-c8b16ef458ad"
+        "simplify-4a62e5ed-957f-47c6-82d1-c8b16ef458ad",
+        "simplify-8b6954b4-b68d-4785-8074-d80492785352"
       ],
       "company": "Advanced Energy",
       "title": "Firmware Engineer Intern",
       "location": "Fort Collins, CO; Eden Prairie, MN",
       "link": "https://jobs.advanced-energy.com/job/Fort-Collins-Intern-Firmware-Engineer-Spring-2027-CO-80525/1453648400/?ats=successfactors",
-      "posted": "2026-12-02",
+      "posted": "2026-12-04",
       "term": "Spring 2027",
       "flags": "",
       "region": "us"
@@ -5875,20 +5792,6 @@
       "region": "us"
     },
     {
-      "id": "simplify-4ccc4882-9c6b-4b28-b158-1e19f13789d6",
-      "ids": [
-        "simplify-4ccc4882-9c6b-4b28-b158-1e19f13789d6"
-      ],
-      "company": "Altera",
-      "title": "Embedded Solutions Intern",
-      "location": "Toronto, ON, Canada",
-      "link": "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/Embedded-Solutions-Intern_R03512",
-      "posted": "2026-11-24",
-      "term": "",
-      "flags": "",
-      "region": "canada"
-    },
-    {
       "id": "simplify-55867962-d7ee-4d8e-ba9b-d7e6d5afe18a",
       "ids": [
         "simplify-55867962-d7ee-4d8e-ba9b-d7e6d5afe18a"
@@ -5934,13 +5837,14 @@
       "id": "simplify-2de6cbd7-63f1-469a-9fb5-b1016585a1cd",
       "ids": [
         "simplify-2de6cbd7-63f1-469a-9fb5-b1016585a1cd",
+        "simplify-2def8634-3841-4101-af8f-19354f2ee016",
         "simplify-46c59920-f06b-46d9-8365-a87b274fc68b"
       ],
       "company": "Analog Devices",
       "title": "Analog Design Engineer Intern",
-      "location": "San Jose, CA; Dallas, TX",
+      "location": "San Jose, CA; Beaverton, OR; Dallas, TX",
       "link": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Analog-Design-Engineer-Intern_R269549",
-      "posted": "2026-11-18",
+      "posted": "2026-12-03",
       "term": "Summer 2027",
       "flags": "",
       "region": "us"
@@ -6140,20 +6044,6 @@
       "posted": "2026-11-30",
       "term": "Summer 2027",
       "flags": "",
-      "region": "us"
-    },
-    {
-      "id": "simplify-deca8dcb-10b2-491d-adfb-22c19bfb6bca",
-      "ids": [
-        "simplify-deca8dcb-10b2-491d-adfb-22c19bfb6bca"
-      ],
-      "company": "RTX",
-      "title": "Digital Design Engineer 2 Intern",
-      "location": "Tucson, AZ",
-      "link": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-M02--1151-E-Hermans-Rd--BLDG-M02/Digital-Design-Engineer-II---onsite_01888883",
-      "posted": "2026-11-12",
-      "term": "",
-      "flags": "\ud83c\udf93",
       "region": "us"
     },
     {
@@ -6395,18 +6285,131 @@
       "region": "us"
     },
     {
-      "id": "simplify-701ad7d6-9722-4a13-a41e-49b101e2dbba",
+      "id": "simplify-75f56a04-4059-4b1e-b46a-650c197887c1",
       "ids": [
-        "simplify-701ad7d6-9722-4a13-a41e-49b101e2dbba"
+        "simplify-75f56a04-4059-4b1e-b46a-650c197887c1",
+        "simplify-81beef64-58e3-4471-827b-dd95656df07f"
       ],
-      "company": "L3Harris Technologies",
-      "title": "Embedded Software Engineering Intern",
-      "location": "Ottawa, ON, Canada",
-      "link": "https://jobs.l3harris.com/job/Ottawa-Embedded-Software-Engineering-Intern-ON-K2H-9N6/1455570900/?ats=successfactors",
+      "company": "Marvell",
+      "title": "Hardware & Design Verification Intern",
+      "location": "Santa Clara, CA",
+      "link": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865-1",
+      "posted": "2026-12-03",
+      "term": "Summer 2027",
+      "flags": "",
+      "region": "us"
+    },
+    {
+      "id": "simplify-48c464ec-268b-4fbe-a765-3941fb86f1d5",
+      "ids": [
+        "simplify-48c464ec-268b-4fbe-a765-3941fb86f1d5"
+      ],
+      "company": "Roche",
+      "title": "Systems & Hardware Development Intern",
+      "location": "Tucson, AZ",
+      "link": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Systems---Hardware-Development_202610-127280-2",
+      "posted": "2026-11-11",
+      "term": "Summer 2027",
+      "flags": "",
+      "region": "us"
+    },
+    {
+      "id": "simplify-88f48764-6c86-4fc7-b473-00ac8a7bec00",
+      "ids": [
+        "simplify-88f48764-6c86-4fc7-b473-00ac8a7bec00"
+      ],
+      "company": "Moog",
+      "title": "Electrical Engineer Intern - FPGA Design",
+      "location": "East Aurora, NY",
+      "link": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Electrical-Engineering---FPGA-Design_R-26-21620",
+      "posted": "2026-12-03",
+      "term": "Summer 2027",
+      "flags": "",
+      "region": "us"
+    },
+    {
+      "id": "simplify-dafe1ef6-0862-4434-985e-31610ac09560",
+      "ids": [
+        "simplify-dafe1ef6-0862-4434-985e-31610ac09560"
+      ],
+      "company": "Starfish Space",
+      "title": "Electrical Engineering Intern",
+      "location": "Tukwila, WA",
+      "link": "https://jobs.ashbyhq.com/starfish-space-inc/b7507c26-5153-4cb7-a754-683218178a4c/application?embed=true",
+      "posted": "2026-12-03",
+      "term": "Summer 2027",
+      "flags": "",
+      "region": "us"
+    },
+    {
+      "id": "simplify-35d537f7-d57b-4024-82b8-2463302e9f4e",
+      "ids": [
+        "simplify-35d537f7-d57b-4024-82b8-2463302e9f4e"
+      ],
+      "company": "Draper",
+      "title": "Systems Engineer Intern",
+      "location": "Cambridge, MA",
+      "link": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Engineering-Intern--Summer-2027-_JR003202-1",
+      "posted": "2026-12-03",
+      "term": "Summer 2027",
+      "flags": "",
+      "region": "us"
+    },
+    {
+      "id": "simplify-f01f7048-0320-486b-90d6-08df95cf86e8",
+      "ids": [
+        "simplify-f01f7048-0320-486b-90d6-08df95cf86e8"
+      ],
+      "company": "SiMa.ai",
+      "title": "VLSI CAD and Design Methodologies Intern",
+      "location": "San Jose, CA",
+      "link": "https://jobs.jobvite.com/simaai/job/o9raBfw5?nl=1&nl=1&fr=false",
       "posted": "2026-12-03",
       "term": "Winter 2027",
+      "flags": "\ud83c\udf93",
+      "region": "us"
+    },
+    {
+      "id": "simplify-aa9bcffe-0d66-4a14-b77c-9014cc33b4e9",
+      "ids": [
+        "simplify-aa9bcffe-0d66-4a14-b77c-9014cc33b4e9"
+      ],
+      "company": "CHIRP Robotics",
+      "title": "Hardware Intern - Electrical - Embedded Systems",
+      "location": "Torrance, CA",
+      "link": "https://jobs.lever.co/chirprobotics/28bb278a-a1f9-4a90-899c-d46c13feff09/apply",
+      "posted": "2026-12-04",
+      "term": "",
       "flags": "",
-      "region": "canada"
+      "region": "us"
+    },
+    {
+      "id": "simplify-4cd81082-8d61-4caa-8c93-17619bd07af0",
+      "ids": [
+        "simplify-4cd81082-8d61-4caa-8c93-17619bd07af0"
+      ],
+      "company": "Sunday Robotics",
+      "title": "Robotics Systems Engineer Intern",
+      "location": "Redwood City, CA",
+      "link": "https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50/application?embed=true",
+      "posted": "2026-12-04",
+      "term": "Spring 2027",
+      "flags": "",
+      "region": "us"
+    },
+    {
+      "id": "simplify-ef61d0e9-01f8-4c6d-a590-f6bac4200599",
+      "ids": [
+        "simplify-ef61d0e9-01f8-4c6d-a590-f6bac4200599"
+      ],
+      "company": "ASML",
+      "title": "Electrical Connectivity Design Engineering Intern - Electronics Development",
+      "location": "Wilton, CT",
+      "link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electronics-Development_J-00356209",
+      "posted": "2026-12-04",
+      "term": "Summer 2027",
+      "flags": "",
+      "region": "us"
     },
     {
       "id": "ashby-skydio-1ac972b1-8094-4765-8869-63e1c4d50dea",
@@ -6473,7 +6476,7 @@
       "title": "Low-Level Software Engineer, LLK",
       "location": "Toronto, Ontario, Canada",
       "link": "https://job-boards.greenhouse.io/tenstorrent/jobs/5260226007",
-      "posted": "2026-12-03",
+      "posted": "2026-12-04",
       "term": "",
       "flags": "",
       "region": "canada"
@@ -6487,7 +6490,7 @@
       "title": "Physical Design Engineer, AI Accelerator IP",
       "location": "Austin, Texas, United States; Belgrade, Serbia; Toronto, Ontario, Canada",
       "link": "https://job-boards.greenhouse.io/tenstorrent/jobs/5198590007",
-      "posted": "2026-12-03",
+      "posted": "2026-12-04",
       "term": "",
       "flags": "",
       "region": "canada"
@@ -6501,7 +6504,7 @@
       "title": "Physical Design Methodology Engineer, AI HW IP",
       "location": "Austin, Texas, United States; Belgrade, Serbia; Toronto, Ontario, Canada",
       "link": "https://job-boards.greenhouse.io/tenstorrent/jobs/5198608007",
-      "posted": "2026-12-03",
+      "posted": "2026-12-04",
       "term": "",
       "flags": "",
       "region": "canada"
@@ -6515,7 +6518,7 @@
       "title": "Software Engineer, Acceleration Kernel Development",
       "location": "Santa Clara, California, United States; Toronto, Ontario, Canada",
       "link": "https://job-boards.greenhouse.io/tenstorrent/jobs/4155609007",
-      "posted": "2026-12-03",
+      "posted": "2026-12-04",
       "term": "",
       "flags": "",
       "region": "canada"
@@ -6529,7 +6532,7 @@
       "title": "Systems Engineer, Data Center Debug",
       "location": "Santa Clara, California, United States; Toronto, Ontario, Canada",
       "link": "https://job-boards.greenhouse.io/tenstorrent/jobs/5143663007",
-      "posted": "2026-12-03",
+      "posted": "2026-12-04",
       "term": "",
       "flags": "",
       "region": "canada"
@@ -6564,15 +6567,15 @@
       "region": "us"
     },
     {
-      "id": "ti-25016332",
+      "id": "ti-25016327",
       "ids": [
-        "ti-25016332"
+        "ti-25016327"
       ],
       "company": "Texas Instruments",
-      "title": "Systems Engineering Intern - Edge AI",
-      "location": "Dallas, TX, United States",
-      "link": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016332",
-      "posted": "2026-11-30",
+      "title": "Magnetics Systems Engineering Intern",
+      "location": "Santa Clara, CA, United States",
+      "link": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016327",
+      "posted": "2026-12-04",
       "term": "",
       "flags": "",
       "region": "us"
@@ -6601,6 +6604,20 @@
       "location": "Dallas, TX, United States",
       "link": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017545",
       "posted": "2026-09-02",
+      "term": "",
+      "flags": "",
+      "region": "us"
+    },
+    {
+      "id": "ti-25016332",
+      "ids": [
+        "ti-25016332"
+      ],
+      "company": "Texas Instruments",
+      "title": "Systems Engineering Intern - Edge AI",
+      "location": "Dallas, TX, United States",
+      "link": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016332",
+      "posted": "2026-11-30",
       "term": "",
       "flags": "",
       "region": "us"
@@ -6760,20 +6777,6 @@
       "region": "us"
     },
     {
-      "id": "ti-25016336",
-      "ids": [
-        "ti-25016336"
-      ],
-      "company": "Texas Instruments",
-      "title": "Systems Engineering Intern (Robotics and AI) at Kilby Labs",
-      "location": "Dallas, TX, United States",
-      "link": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016336",
-      "posted": "2026-11-19",
-      "term": "",
-      "flags": "",
-      "region": "us"
-    },
-    {
       "id": "ti-25016345",
       "ids": [
         "ti-25016345"
@@ -6783,6 +6786,20 @@
       "location": "Santa Clara, CA, United States",
       "link": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016345",
       "posted": "2026-11-13",
+      "term": "",
+      "flags": "",
+      "region": "us"
+    },
+    {
+      "id": "ti-25016336",
+      "ids": [
+        "ti-25016336"
+      ],
+      "company": "Texas Instruments",
+      "title": "Systems Engineering Intern (Robotics and AI) at Kilby Labs",
+      "location": "Dallas, TX, United States",
+      "link": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016336",
+      "posted": "2026-11-19",
       "term": "",
       "flags": "",
       "region": "us"
@@ -6825,20 +6842,6 @@
       "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
       "location": "Mountain View, CA, USA; San Francisco, CA, USA",
       "link": "https://careers.withwaymo.com/jobs?gh_jid=8243556",
-      "posted": "2026-11-12",
-      "term": "Summer 2027",
-      "flags": "\ud83c\udf93",
-      "region": "us"
-    },
-    {
-      "id": "greenhouse-waymo-8257159",
-      "ids": [
-        "greenhouse-waymo-8257159"
-      ],
-      "company": "Waymo",
-      "title": "2027 Summer Intern, MS/PhD, ML Systems & Behavior Discovery",
-      "location": "Mountain View, CA, USA",
-      "link": "https://careers.withwaymo.com/jobs?gh_jid=8257159",
       "posted": "2026-11-12",
       "term": "Summer 2027",
       "flags": "\ud83c\udf93",
@@ -6896,20 +6899,6 @@
       "location": "Foster City, CA",
       "link": "https://jobs.lever.co/zoox/54be0f19-9a45-466d-89bc-bc72dd3f9d68",
       "posted": "2026-11-11",
-      "term": "",
-      "flags": "",
-      "region": "us"
-    },
-    {
-      "id": "lever-zoox-07f0834f-06ec-44c7-a24b-3efa08589d38",
-      "ids": [
-        "lever-zoox-07f0834f-06ec-44c7-a24b-3efa08589d38"
-      ],
-      "company": "Zoox",
-      "title": "Contract Student Worker  \u2013 Firmware Engineer (FW Thermal/Body)",
-      "location": "Foster City, CA",
-      "link": "https://jobs.lever.co/zoox/07f0834f-06ec-44c7-a24b-3efa08589d38",
-      "posted": "2026-04-15",
       "term": "",
       "flags": "",
       "region": "us"
