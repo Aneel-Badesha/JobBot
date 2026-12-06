@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-05T22:33:44.616954+00:00",
+  "updated": "2026-12-06T22:33:55.768432+00:00",
   "jobs": [
+    {
+      "id": "workday-altera-job/Toronto-Ontario-Canada/Embedded-Solutions-Intern_R03512",
+      "ids": [
+        "workday-altera-job/Toronto-Ontario-Canada/Embedded-Solutions-Intern_R03512",
+        "simplify-4ccc4882-9c6b-4b28-b158-1e19f13789d6"
+      ],
+      "company": "Altera",
+      "title": "Embedded Solutions Intern",
+      "location": "Toronto, Ontario, Canada; Toronto, ON, Canada",
+      "link": "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/Embedded-Solutions-Intern_R03512",
+      "posted": "2026-11-24",
+      "term": "",
+      "flags": "",
+      "region": "canada"
+    },
+    {
+      "id": "workday-altera-job/Toronto-Ontario-Canada/FPGA-Design-Verification-Intern_R03440",
+      "ids": [
+        "workday-altera-job/Toronto-Ontario-Canada/FPGA-Design-Verification-Intern_R03440",
+        "simplify-eef0bf45-79ba-49ea-8ea8-a7ba15a0b810"
+      ],
+      "company": "Altera",
+      "title": "FPGA Design Verification Intern",
+      "location": "Toronto, Ontario, Canada; Toronto, ON, Canada",
+      "link": "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/FPGA-Design-Verification-Intern_R03440",
+      "posted": "2026-11-09",
+      "term": "",
+      "flags": "",
+      "region": "canada"
+    },
     {
       "id": "amazon-10616046",
       "ids": [
@@ -1023,50 +1053,6 @@
       "region": "canada"
     },
     {
-      "id": "microsoft-200069517",
-      "ids": [
-        "microsoft-200069517",
-        "simplify-c6e71168-5228-45f2-aae2-4d2e90ad34a0"
-      ],
-      "company": "Microsoft",
-      "title": "Research Intern - AI-Assisted Hardware Design and Security",
-      "location": "Redmond, WA, US",
-      "link": "https://apply.careers.microsoft.com/careers/job/1970393557113289",
-      "posted": "2026-12-05",
-      "term": "",
-      "flags": "\ud83c\udf93",
-      "region": "us"
-    },
-    {
-      "id": "microsoft-200069521",
-      "ids": [
-        "microsoft-200069521",
-        "simplify-8e06a607-9399-48e5-8bf0-e469a69d5d8a"
-      ],
-      "company": "Microsoft",
-      "title": "Research Intern - Crypto Agility for Hardware Root of Trust",
-      "location": "Redmond, WA, US",
-      "link": "https://apply.careers.microsoft.com/careers/job/1970393557113294",
-      "posted": "2026-12-05",
-      "term": "",
-      "flags": "\ud83c\udf93",
-      "region": "us"
-    },
-    {
-      "id": "microsoft-200065702",
-      "ids": [
-        "microsoft-200065702"
-      ],
-      "company": "Microsoft",
-      "title": "Research Intern - Research in Software Engineering, ML Systems, Agents",
-      "location": "Redmond, WA, US",
-      "link": "https://apply.careers.microsoft.com/careers/job/1970393557054069",
-      "posted": "2026-12-04",
-      "term": "",
-      "flags": "",
-      "region": "us"
-    },
-    {
       "id": "greenhouse-neuralink-7565469003",
       "ids": [
         "greenhouse-neuralink-7565469003"
@@ -1249,20 +1235,6 @@
       "region": "us"
     },
     {
-      "id": "rivian-38593",
-      "ids": [
-        "rivian-38593"
-      ],
-      "company": "Rivian",
-      "title": "UIUC Research Park Intern - FPGA Design",
-      "location": "Champaign, Illinois",
-      "link": "https://careers.rivian.com/jobs/38593?lang=en-us",
-      "posted": "2026-12-01",
-      "term": "",
-      "flags": "",
-      "region": "us"
-    },
-    {
       "id": "rivian-36514",
       "ids": [
         "rivian-36514"
@@ -1272,6 +1244,20 @@
       "location": "Champaign, Illinois",
       "link": "https://careers.rivian.com/jobs/36514?lang=en-us",
       "posted": "2026-11-17",
+      "term": "",
+      "flags": "",
+      "region": "us"
+    },
+    {
+      "id": "rivian-38593",
+      "ids": [
+        "rivian-38593"
+      ],
+      "company": "Rivian",
+      "title": "UIUC Research Park Intern - FPGA Design",
+      "location": "Champaign, Illinois",
+      "link": "https://careers.rivian.com/jobs/38593?lang=en-us",
+      "posted": "2026-12-01",
       "term": "",
       "flags": "",
       "region": "us"
@@ -1623,14 +1609,15 @@
       "region": "us"
     },
     {
-      "id": "simplify-675886a1-7300-4775-bdcd-b8f018f80d5a",
+      "id": "simplify-64937bd9-0018-42de-9034-181d0d384f1d",
       "ids": [
+        "simplify-64937bd9-0018-42de-9034-181d0d384f1d",
         "simplify-675886a1-7300-4775-bdcd-b8f018f80d5a"
       ],
       "company": "Rockwell Automation",
       "title": "Embedded Software Engineer Co-op",
       "location": "Mayfield Heights, OH",
-      "link": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mayfield-Heights-Ohio-United-States/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473",
+      "link": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473-1",
       "posted": "2026-08-10",
       "term": "Spring 2027, Summer 2027",
       "flags": "",
@@ -4844,20 +4831,6 @@
       "region": "us"
     },
     {
-      "id": "simplify-eef0bf45-79ba-49ea-8ea8-a7ba15a0b810",
-      "ids": [
-        "simplify-eef0bf45-79ba-49ea-8ea8-a7ba15a0b810"
-      ],
-      "company": "Altera",
-      "title": "FPGA Design Verification Intern",
-      "location": "Toronto, ON, Canada",
-      "link": "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/FPGA-Design-Verification-Intern_R03440",
-      "posted": "2026-11-09",
-      "term": "",
-      "flags": "",
-      "region": "canada"
-    },
-    {
       "id": "simplify-532e2d8b-3d5d-4469-b85c-3e90d722d47c",
       "ids": [
         "simplify-532e2d8b-3d5d-4469-b85c-3e90d722d47c"
@@ -5409,20 +5382,6 @@
       "region": "us"
     },
     {
-      "id": "simplify-09de125b-81fc-4aaf-abf4-9de34a890a79",
-      "ids": [
-        "simplify-09de125b-81fc-4aaf-abf4-9de34a890a79"
-      ],
-      "company": "Texas Instruments",
-      "title": "Systems Engineer Intern - Gan",
-      "location": "Dallas, TX",
-      "link": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020388",
-      "posted": "2026-11-19",
-      "term": "",
-      "flags": "\ud83c\udf93",
-      "region": "us"
-    },
-    {
       "id": "simplify-d5e85bac-e66d-4ac0-9624-4882e3634ade",
       "ids": [
         "simplify-d5e85bac-e66d-4ac0-9624-4882e3634ade"
@@ -5791,20 +5750,6 @@
       "region": "us"
     },
     {
-      "id": "simplify-4ccc4882-9c6b-4b28-b158-1e19f13789d6",
-      "ids": [
-        "simplify-4ccc4882-9c6b-4b28-b158-1e19f13789d6"
-      ],
-      "company": "Altera",
-      "title": "Embedded Solutions Intern",
-      "location": "Toronto, ON, Canada",
-      "link": "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/Embedded-Solutions-Intern_R03512",
-      "posted": "2026-11-24",
-      "term": "",
-      "flags": "",
-      "region": "canada"
-    },
-    {
       "id": "simplify-55867962-d7ee-4d8e-ba9b-d7e6d5afe18a",
       "ids": [
         "simplify-55867962-d7ee-4d8e-ba9b-d7e6d5afe18a"
@@ -6127,6 +6072,34 @@
       "posted": "2026-12-02",
       "term": "Summer 2027",
       "flags": "",
+      "region": "us"
+    },
+    {
+      "id": "simplify-c6e71168-5228-45f2-aae2-4d2e90ad34a0",
+      "ids": [
+        "simplify-c6e71168-5228-45f2-aae2-4d2e90ad34a0"
+      ],
+      "company": "Microsoft",
+      "title": "Research Intern - AI-Assisted Hardware Design and Security",
+      "location": "Redmond, WA",
+      "link": "https://apply.careers.microsoft.com/careers/job/1970393557113289",
+      "posted": "2026-12-02",
+      "term": "",
+      "flags": "\ud83c\udf93",
+      "region": "us"
+    },
+    {
+      "id": "simplify-8e06a607-9399-48e5-8bf0-e469a69d5d8a",
+      "ids": [
+        "simplify-8e06a607-9399-48e5-8bf0-e469a69d5d8a"
+      ],
+      "company": "Microsoft",
+      "title": "Research Intern - Crypto Agility for Hardware Root of Trust",
+      "location": "Redmond, WA",
+      "link": "https://apply.careers.microsoft.com/careers/job/1970393557113294",
+      "posted": "2026-12-02",
+      "term": "",
+      "flags": "\ud83c\udf93",
       "region": "us"
     },
     {
@@ -6492,6 +6465,118 @@
       "link": "https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Systems-Engineering-Co-Op--Spring---Summer-2027-_R-03230-1",
       "posted": "2026-12-04",
       "term": "Summer 2027",
+      "flags": "",
+      "region": "us"
+    },
+    {
+      "id": "simplify-1f106c83-8f75-413f-8c8a-c60c0dcadf47",
+      "ids": [
+        "simplify-1f106c83-8f75-413f-8c8a-c60c0dcadf47"
+      ],
+      "company": "Skyworks",
+      "title": "Digital Systems Engineering Intern",
+      "location": "United States",
+      "link": "https://careers.skyworksinc.com/job/Greensboro-Digital-Systems-Engineering-Intern-NC-27409/1444656500/?ats=successfactors",
+      "posted": "2026-10-28",
+      "term": "",
+      "flags": "",
+      "region": "us"
+    },
+    {
+      "id": "simplify-119db96f-72b5-430c-ab66-31ab464115ab",
+      "ids": [
+        "simplify-119db96f-72b5-430c-ab66-31ab464115ab"
+      ],
+      "company": "Skyworks",
+      "title": "Firmware Co-op",
+      "location": "United States",
+      "link": "https://careers.skyworksinc.com/job/Hillsboro-Firmware-Co-Op-OR-97006/1453487200/?ats=successfactors",
+      "posted": "2026-11-24",
+      "term": "",
+      "flags": "\ud83c\udf93",
+      "region": "us"
+    },
+    {
+      "id": "simplify-03e47aa8-ae82-497d-b1fb-5d3b96b66ce1",
+      "ids": [
+        "simplify-03e47aa8-ae82-497d-b1fb-5d3b96b66ce1"
+      ],
+      "company": "Skyworks",
+      "title": "Timing Analog Mixed Signal Design Intern",
+      "location": "United States",
+      "link": "https://careers.skyworksinc.com/job/Nashua-Timing-Analog-Mixed-Signal-Design-Summer-2027-Intern-NH-03062/1447410000/?ats=successfactors",
+      "posted": "2026-11-03",
+      "term": "Summer 2027",
+      "flags": "\ud83c\udf93",
+      "region": "us"
+    },
+    {
+      "id": "simplify-f4e0e12d-a5fe-47cd-807d-a88422f4a9f7",
+      "ids": [
+        "simplify-f4e0e12d-a5fe-47cd-807d-a88422f4a9f7"
+      ],
+      "company": "Skyworks",
+      "title": "Power Amplifier IC Design Co-op",
+      "location": "Irvine, CA",
+      "link": "https://careers.skyworksinc.com/job/Irvine-Power-Amplifier-IC-Design-Co-Op-(WinterSpring-2027)-CA-92617/1423918700/?ats=successfactors",
+      "posted": "2026-08-27",
+      "term": "Winter 2027, Spring 2027",
+      "flags": "\ud83c\udf93",
+      "region": "us"
+    },
+    {
+      "id": "simplify-d465e805-2cdd-4603-91ee-c3ab0991e120",
+      "ids": [
+        "simplify-d465e805-2cdd-4603-91ee-c3ab0991e120"
+      ],
+      "company": "Skyworks",
+      "title": "Analog Design Intern",
+      "location": "United States",
+      "link": "https://careers.skyworksinc.com/job/Austin-Analog-Design-Intern-TX-78702/1420551800/?ats=successfactors",
+      "posted": "2026-08-18",
+      "term": "Summer 2027",
+      "flags": "\ud83c\udf93",
+      "region": "us"
+    },
+    {
+      "id": "simplify-4de95f07-ca9d-4ea3-a217-ed2481fbe42b",
+      "ids": [
+        "simplify-4de95f07-ca9d-4ea3-a217-ed2481fbe42b"
+      ],
+      "company": "Skyworks",
+      "title": "Physical Verification Intern",
+      "location": "United States",
+      "link": "https://careers.skyworksinc.com/job/Greensboro-Physical-Verification-Intern-NC-27409/1443878500/?ats=successfactors",
+      "posted": "2026-10-26",
+      "term": "",
+      "flags": "",
+      "region": "us"
+    },
+    {
+      "id": "simplify-4243f914-2876-447b-8c81-c76dd7ce3a7f",
+      "ids": [
+        "simplify-4243f914-2876-447b-8c81-c76dd7ce3a7f"
+      ],
+      "company": "Skyworks",
+      "title": "Digital Design Intern",
+      "location": "United States",
+      "link": "https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1431940600/?ats=successfactors",
+      "posted": "2026-09-21",
+      "term": "",
+      "flags": "",
+      "region": "us"
+    },
+    {
+      "id": "simplify-434d58d4-8472-46f6-8d25-2b9b7952ce9d",
+      "ids": [
+        "simplify-434d58d4-8472-46f6-8d25-2b9b7952ce9d"
+      ],
+      "company": "Skyworks",
+      "title": "Analog IC Design Co-op",
+      "location": "Cedar Rapids, IA",
+      "link": "https://careers.skyworksinc.com/job/Cedar-Rapids-Analog-IC-Design-Co-Op-(SummerFall-2027)-IA-52411/1432667400/?ats=successfactors",
+      "posted": "2026-09-22",
+      "term": "Summer 2027, Fall 2027",
       "flags": "",
       "region": "us"
     },
